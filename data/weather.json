@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:50:34+09:00",
+  "generatedAt": "2026-12-07T01:54:41+09:00",
   "beaches": {
     "haeundae": {
       "name": "해운대해수욕장",
@@ -9,58 +9,58 @@
       },
       "status": "ok",
       "current": {
-        "temperature": 14.4,
-        "humidity": 92,
-        "rain1h": 0,
+        "temperature": 14.2,
+        "humidity": 93,
+        "rain1h": -998.9,
         "precipitationType": "없음",
-        "windSpeed": 4.2,
-        "observedAt": "2026-12-06T16:00+09:00"
+        "windSpeed": 1.6,
+        "observedAt": "2026-12-07T01:00+09:00"
       },
       "forecast": [
         {
-          "date": "20261206",
-          "time": "1500",
-          "temperature": 17,
-          "rainProbability": 60,
-          "sky": "비",
-          "precipitationType": "비"
-        },
-        {
-          "date": "20261206",
-          "time": "1600",
-          "temperature": 17,
-          "rainProbability": 60,
-          "sky": "비",
-          "precipitationType": "비"
-        },
-        {
-          "date": "20261206",
-          "time": "1700",
+          "date": "20261207",
+          "time": "0000",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1800",
+          "date": "20261207",
+          "time": "0100",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1900",
+          "date": "20261207",
+          "time": "0200",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "2000",
+          "date": "20261207",
+          "time": "0300",
           "temperature": 16,
+          "rainProbability": 60,
+          "sky": "비",
+          "precipitationType": "비"
+        },
+        {
+          "date": "20261207",
+          "time": "0400",
+          "temperature": 15,
+          "rainProbability": 60,
+          "sky": "비",
+          "precipitationType": "비"
+        },
+        {
+          "date": "20261207",
+          "time": "0500",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
@@ -75,58 +75,58 @@
       },
       "status": "ok",
       "current": {
-        "temperature": 14.4,
-        "humidity": 92,
-        "rain1h": 0,
+        "temperature": 14.2,
+        "humidity": 93,
+        "rain1h": -998.9,
         "precipitationType": "없음",
-        "windSpeed": 4.2,
-        "observedAt": "2026-12-06T16:00+09:00"
+        "windSpeed": 1.6,
+        "observedAt": "2026-12-07T01:00+09:00"
       },
       "forecast": [
         {
-          "date": "20261206",
-          "time": "1500",
-          "temperature": 17,
-          "rainProbability": 60,
-          "sky": "비",
-          "precipitationType": "비"
-        },
-        {
-          "date": "20261206",
-          "time": "1600",
-          "temperature": 17,
-          "rainProbability": 60,
-          "sky": "비",
-          "precipitationType": "비"
-        },
-        {
-          "date": "20261206",
-          "time": "1700",
+          "date": "20261207",
+          "time": "0000",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1800",
+          "date": "20261207",
+          "time": "0100",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1900",
+          "date": "20261207",
+          "time": "0200",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "2000",
+          "date": "20261207",
+          "time": "0300",
           "temperature": 16,
+          "rainProbability": 60,
+          "sky": "비",
+          "precipitationType": "비"
+        },
+        {
+          "date": "20261207",
+          "time": "0400",
+          "temperature": 15,
+          "rainProbability": 60,
+          "sky": "비",
+          "precipitationType": "비"
+        },
+        {
+          "date": "20261207",
+          "time": "0500",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
@@ -141,58 +141,58 @@
       },
       "status": "ok",
       "current": {
-        "temperature": 14.4,
+        "temperature": 14.6,
         "humidity": 92,
-        "rain1h": 0,
+        "rain1h": -998.9,
         "precipitationType": "없음",
-        "windSpeed": 4.2,
-        "observedAt": "2026-12-06T16:00+09:00"
+        "windSpeed": 1.5,
+        "observedAt": "2026-12-07T01:00+09:00"
       },
       "forecast": [
         {
-          "date": "20261206",
-          "time": "1500",
-          "temperature": 17,
-          "rainProbability": 70,
-          "sky": "비",
-          "precipitationType": "비"
-        },
-        {
-          "date": "20261206",
-          "time": "1600",
+          "date": "20261207",
+          "time": "0000",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1700",
+          "date": "20261207",
+          "time": "0100",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1800",
+          "date": "20261207",
+          "time": "0200",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1900",
+          "date": "20261207",
+          "time": "0300",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "2000",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0400",
+          "temperature": 15,
+          "rainProbability": 60,
+          "sky": "비",
+          "precipitationType": "비"
+        },
+        {
+          "date": "20261207",
+          "time": "0500",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
@@ -207,58 +207,58 @@
       },
       "status": "ok",
       "current": {
-        "temperature": 15.1,
-        "humidity": 84,
-        "rain1h": 0,
+        "temperature": 13.9,
+        "humidity": 94,
+        "rain1h": -998.9,
         "precipitationType": "없음",
-        "windSpeed": 3.2,
-        "observedAt": "2026-12-06T16:00+09:00"
+        "windSpeed": 2.5,
+        "observedAt": "2026-12-07T01:00+09:00"
       },
       "forecast": [
         {
-          "date": "20261206",
-          "time": "1500",
-          "temperature": 16,
-          "rainProbability": 70,
-          "sky": "비",
-          "precipitationType": "비"
-        },
-        {
-          "date": "20261206",
-          "time": "1600",
+          "date": "20261207",
+          "time": "0000",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1700",
+          "date": "20261207",
+          "time": "0100",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1800",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0200",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1900",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0300",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "2000",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0400",
+          "temperature": 15,
+          "rainProbability": 60,
+          "sky": "비",
+          "precipitationType": "비"
+        },
+        {
+          "date": "20261207",
+          "time": "0500",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
@@ -273,58 +273,58 @@
       },
       "status": "ok",
       "current": {
-        "temperature": 15.1,
-        "humidity": 84,
-        "rain1h": 0,
+        "temperature": 13.8,
+        "humidity": 94,
+        "rain1h": -998.9,
         "precipitationType": "없음",
-        "windSpeed": 3.2,
-        "observedAt": "2026-12-06T16:00+09:00"
+        "windSpeed": 2.6,
+        "observedAt": "2026-12-07T01:00+09:00"
       },
       "forecast": [
         {
-          "date": "20261206",
-          "time": "1500",
-          "temperature": 16,
-          "rainProbability": 70,
-          "sky": "비",
-          "precipitationType": "비"
-        },
-        {
-          "date": "20261206",
-          "time": "1600",
-          "temperature": 16,
-          "rainProbability": 70,
-          "sky": "비",
-          "precipitationType": "비"
-        },
-        {
-          "date": "20261206",
-          "time": "1700",
+          "date": "20261207",
+          "time": "0000",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1800",
+          "date": "20261207",
+          "time": "0100",
           "temperature": 16,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1900",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0200",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "2000",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0300",
+          "temperature": 15,
+          "rainProbability": 60,
+          "sky": "비",
+          "precipitationType": "비"
+        },
+        {
+          "date": "20261207",
+          "time": "0400",
+          "temperature": 15,
+          "rainProbability": 60,
+          "sky": "비",
+          "precipitationType": "비"
+        },
+        {
+          "date": "20261207",
+          "time": "0500",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
@@ -339,58 +339,58 @@
       },
       "status": "ok",
       "current": {
-        "temperature": 13.6,
-        "humidity": 94,
-        "rain1h": 0,
+        "temperature": 15.2,
+        "humidity": 91,
+        "rain1h": -998.9,
         "precipitationType": "없음",
-        "windSpeed": 2.2,
-        "observedAt": "2026-12-06T16:00+09:00"
+        "windSpeed": 1.4,
+        "observedAt": "2026-12-07T01:00+09:00"
       },
       "forecast": [
         {
-          "date": "20261206",
-          "time": "1500",
-          "temperature": 17,
+          "date": "20261207",
+          "time": "0000",
+          "temperature": 15,
+          "rainProbability": 70,
+          "sky": "비",
+          "precipitationType": "비"
+        },
+        {
+          "date": "20261207",
+          "time": "0100",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1600",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0200",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1700",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0300",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1800",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0400",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1900",
-          "temperature": 16,
-          "rainProbability": 60,
-          "sky": "비",
-          "precipitationType": "비"
-        },
-        {
-          "date": "20261206",
-          "time": "2000",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0500",
+          "temperature": 14,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
@@ -405,58 +405,58 @@
       },
       "status": "ok",
       "current": {
-        "temperature": 13.6,
-        "humidity": 94,
-        "rain1h": 0,
+        "temperature": 15.3,
+        "humidity": 91,
+        "rain1h": -998.9,
         "precipitationType": "없음",
-        "windSpeed": 2.2,
-        "observedAt": "2026-12-06T16:00+09:00"
+        "windSpeed": 1.3,
+        "observedAt": "2026-12-07T01:00+09:00"
       },
       "forecast": [
         {
-          "date": "20261206",
-          "time": "1500",
-          "temperature": 17,
+          "date": "20261207",
+          "time": "0000",
+          "temperature": 15,
+          "rainProbability": 70,
+          "sky": "비",
+          "precipitationType": "비"
+        },
+        {
+          "date": "20261207",
+          "time": "0100",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1600",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0200",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1700",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0300",
+          "temperature": 15,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1800",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0400",
+          "temperature": 14,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
         },
         {
-          "date": "20261206",
-          "time": "1900",
-          "temperature": 16,
-          "rainProbability": 60,
-          "sky": "비",
-          "precipitationType": "비"
-        },
-        {
-          "date": "20261206",
-          "time": "2000",
-          "temperature": 16,
+          "date": "20261207",
+          "time": "0500",
+          "temperature": 14,
           "rainProbability": 60,
           "sky": "비",
           "precipitationType": "비"
